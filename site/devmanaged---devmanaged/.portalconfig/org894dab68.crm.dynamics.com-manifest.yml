@@ -48,6 +48,16 @@ adx_contentsnippet:
   DisplayName: Search/ResultsTitle
   CheckSum: d64ecf5556808ffc0f44229e3a8e58d5f580e47056fe64cd2f587e9756743525
   IsDeleted: false
+adx_entitypermission:
+- RecordId: 44d9a991-ccc7-4730-b43d-f5dbe4ecc2eb
+  DisplayName: Site Notification - Read (Authenticated)
+  CheckSum: 8d4e83de1f0f1da06710628852fcf54454f1807735a5ae237ee4b1fe249dbbbc
+  IsDeleted: false
+adx_entitypermission_webrole:
+- RecordId: ead77d59-6293-4564-9a80-87f30796fea8
+  DisplayName: $RELATIONSHIP$adx_entitypermission:44d9a991-ccc7-4730-b43d-f5dbe4ecc2eb:adx_webrole
+  CheckSum: fdbe6677b0296e83ad2c3cd337e7bb0a316e0df3898af982306e9c5fddc53500
+  IsDeleted: false
 adx_pagetemplate:
 - RecordId: 1692939d-62a9-4206-8548-583b01ae3dc7
   DisplayName: Default studio template
@@ -129,6 +139,10 @@ adx_sitesetting:
   DisplayName: Search/RecordTypeFacetsEntities
   CheckSum: 9a71f1f9352b9e02b154a5eedd78ff4a7ac3ce45e880014c7a0e601355f4aef1
   IsDeleted: false
+- RecordId: 1884c1f7-07a2-4ac4-8274-081b309d54e4
+  DisplayName: SiteNotifications/Enabled
+  CheckSum: ff199b1880d2ba6c12eeb728d0aee292e29bf70c65caf83cf9bf149ab3edb47f
+  IsDeleted: false
 - RecordId: 1d13081f-3275-4c6c-91af-16af1696b577
   DisplayName: CustomerSupport/DisplayAllUserActivitiesOnTimeline
   CheckSum: 262b7293b38492b52eb79d71049ba5d2ad87a9ee82b6bb78767490d042b57390
@@ -160,6 +174,14 @@ adx_sitesetting:
 - RecordId: 380016af-c06e-4682-b94a-4dab6f3fbc21
   DisplayName: Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress
   CheckSum: 21ef3d80f0d88afb960e8ca32c360eeab0901025ab62915d2efdadd8406ad3a5
+  IsDeleted: false
+- RecordId: 397f3521-416f-4deb-a5f8-a4532d7f611c
+  DisplayName: SiteNotifications/PollIntervalSeconds
+  CheckSum: ffc220a6484db7f3046c5480962c2ba5e7d77c55ae605b799d984ed03e35b6c8
+  IsDeleted: false
+- RecordId: 438641de-b19a-4085-a12d-907d034062f2
+  DisplayName: Webapi/mpp_sitenotification/enabled
+  CheckSum: 0673e01ba976fcaa0bc92bd81c4e49095ec68104dda970333b7dd162a079b936
   IsDeleted: false
 - RecordId: 455522fd-a484-4743-b585-347850080ca1
   DisplayName: OnlineDomains
@@ -265,6 +287,10 @@ adx_sitesetting:
   DisplayName: Authentication/Registration/LocalLoginEnabled
   CheckSum: b783d782e0d8f7ec603c4181f55f945fc5f253f99c0ae7148c8b3ac5c207772a
   IsDeleted: false
+- RecordId: b4f3cbb6-4143-43f5-8122-8c04fdd8a89a
+  DisplayName: Webapi/mpp_sitenotification/fields
+  CheckSum: 8d1feb340791351a3861c2fa97a7af7e711c45c4118c80f1df9601520193c3ab
+  IsDeleted: false
 - RecordId: b58cba5d-fc52-4f80-9770-20af71cdf229
   DisplayName: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
   CheckSum: 49cf2c178db81ebdece85fe5bef89d8064272906968da1f8d73615ac520a34e5
@@ -317,6 +343,10 @@ adx_webfile:
 - RecordId: 4611e972-fde0-4dff-b25a-ccf6214da9fd
   DisplayName: robots.txt
   CheckSum: 013613204836c2287afc7fb5839d825a168ca27f7a7b6d8efe4e3ca3c74fd6dc
+  IsDeleted: false
+- RecordId: 4b3bb11e-4899-4a89-88fe-5620dcb9e799
+  DisplayName: site-notifications.css
+  CheckSum: 25f4bf03f565e04e84a1be4e2e5c989f832de11a2dcd59e3c9d510f54a603b06
   IsDeleted: false
 - RecordId: 6cc279c6-24ef-41f1-ae39-ddcb1758e179
   DisplayName: bootstrap.min.css
@@ -447,7 +477,7 @@ adx_websitelanguage:
 adx_webtemplate:
 - RecordId: 18cc13d1-3a78-4670-b9ed-29991e833ced
   DisplayName: Header
-  CheckSum: 70cdc9b0d781fbef613e9cc50c8274043373209c61415b5c56007801414fdb7a
+  CheckSum: c233186bd4e69a5201dd27e34b7f9be4e3129aef26ed87aee53aedbd31f01104
   IsDeleted: false
 - RecordId: 1d3d90f0-7806-41bd-b9c9-6f4929f225a4
   DisplayName: Languages Dropdown
@@ -456,6 +486,10 @@ adx_webtemplate:
 - RecordId: 1e182530-112a-434d-be01-5fef88fb4e80
   DisplayName: Pagination
   CheckSum: a527181bc568d0c9b89fafd9fccdfbb51104fc5a60310b31453f06d700268e58
+  IsDeleted: false
+- RecordId: 29c9d1fc-6597-4b96-a499-554859990926
+  DisplayName: Site Notifications Script
+  CheckSum: 3c4bc46a853a8cab82f5e5f4dee0e3fdd692fa48f78f6746902d338afc3e9298
   IsDeleted: false
 - RecordId: 3361c717-ec7f-416a-a12d-5c71611e858d
   DisplayName: Pages Breadcrumb
@@ -498,6 +532,10 @@ adx_webtemplate:
   CheckSum: 225e97bb206c26b3a00d6737d016987cd58a4a0b6847a6bbbcff5e2d39c3790b
   IsDeleted: false
 annotation:
+- RecordId: 0c26d8ad-edf2-f111-a5eb-6045bd04a7d2
+  DisplayName: site-notifications.css
+  CheckSum: d0ca2ae2b1acb498005f470907808ca5232f1441b71d9e1bb43bf1e1ad7f15e4
+  IsDeleted: false
 - RecordId: 1fd92180-dff2-f111-a5eb-6045bd04a7d2
   DisplayName: robots.txt
   CheckSum: 1c4584172177407eca807dfef71149d7a63c6c0bd03c2dd6c7a3d793b4e06a37

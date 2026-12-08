@@ -1,0 +1,12 @@
+adx_append: false
+adx_appendto: false
+adx_create: false
+adx_delete: false
+adx_entitylogicalname: mpp_sitenotification
+adx_entityname: Site Notification - Read (Authenticated)
+adx_entitypermission_webrole:
+- ead77d59-6293-4564-9a80-87f30796fea8
+adx_entitypermissionid: 44d9a991-ccc7-4730-b43d-f5dbe4ecc2eb
+adx_read: true
+adx_scope: 756150000
+adx_write: false

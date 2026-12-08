@@ -9,6 +9,15 @@ Power Pages (standard / Liquid site, enhanced data model) developed locally via 
 
 ## Layout
 - `site/devmanaged---devmanaged/` — downloaded site source (web-pages, web-templates, content-snippets, page-templates, web-files, weblink-sets, `.portalconfig`).
+- `dataverse/` — idempotent PowerShell provisioning (Azure CLI token) for solution `SiteNotificationsPoC` (publisher `MrPowerPagesNotifications`, prefix `mpp`, choice prefix 86557): table `mpp_sitenotification`, form/views, model-driven app `mpp_SiteNotifications`.
+
+## Site Notifications PoC
+- Header template renders `#site-notifications` (signed-in users only, inside `{% substitution %}` to bypass header output cache), loads web file `site-notifications.css`, and includes web template **Site Notifications Script** (the JS, wrapped in `{% raw %}`).
+- `.js` is a blocked attachment extension in DEV, so JS must live in web templates, not web files.
+- Site visibility is private (Entra sign-in in front of the whole site). Users must also click **Sign in** on the site for `user` to exist (notifications only render for signed-in users).
+- After uploading web-file (CSS) changes: clear cache at https://devmanaged.powerappsportals.com/_services/about **and** hard-refresh (Ctrl+F5) — browsers cache web files.
+- JS polls `/_api/mpp_sitenotifications` every `SiteNotifications/PollIntervalSeconds` (site setting); `SiteNotifications/Enabled` is the kill switch.
+- Table permission: Global read for Authenticated Users. Web API exposed fields are in `Webapi/mpp_sitenotification/fields`.
 
 ## Workflow
 ```powershell

@@ -138,6 +138,18 @@
     </div>
 </div>
 {% substitution %}
+{% comment %} Site Notifications PoC: signed-in users only; inside substitution so header output caching doesn't freeze it {% endcomment %}
+{% assign site_notifications_enabled = settings['SiteNotifications/Enabled'] | boolean | default: false %}
+{% if user and site_notifications_enabled %}
+<link rel="stylesheet" href="/site-notifications.css" />
+<div id="site-notifications" data-poll-seconds="{{ settings['SiteNotifications/PollIntervalSeconds'] | default: 60 | escape }}">
+    <div class="site-notifications-banners" aria-live="polite"></div>
+    <div class="site-notifications-toasts" aria-live="polite"></div>
+</div>
+{% include 'Site Notifications Script' %}
+{% endif %}
+{% endsubstitution %}
+{% substitution %}
 {% assign current_page = page.id %}
 {% assign sr_page = sitemarkers["Search"].id %}
 {% assign forum_page = sitemarkers["Forums"].id %}

@@ -19,6 +19,10 @@
   adx_name: Search/RecordTypeFacetsEntities
   adx_sitesettingid: 1717338a-3c50-43a8-84d6-e788b734e3dc
   adx_value: Downloads:annotation,adx_webfile
+- adx_description: Turns the site notification banner/toast feature on or off.
+  adx_name: SiteNotifications/Enabled
+  adx_sitesettingid: 1884c1f7-07a2-4ac4-8274-081b309d54e4
+  adx_value: true
 - adx_description: Enabling this setting will show all customer activity on the portal timeline.
   adx_name: CustomerSupport/DisplayAllUserActivitiesOnTimeline
   adx_sitesettingid: 1d13081f-3275-4c6c-91af-16af1696b577
@@ -48,6 +52,14 @@
   adx_name: Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress
   adx_sitesettingid: 380016af-c06e-4682-b94a-4dab6f3fbc21
   adx_value: 5
+- adx_description: How often (seconds) the browser checks for site notifications. Minimum 10.
+  adx_name: SiteNotifications/PollIntervalSeconds
+  adx_sitesettingid: 397f3521-416f-4deb-a5f8-a4532d7f611c
+  adx_value: 60
+- adx_description: Enables Web API read access to Site Notifications.
+  adx_name: Webapi/mpp_sitenotification/enabled
+  adx_sitesettingid: 438641de-b19a-4085-a12d-907d034062f2
+  adx_value: true
 - adx_name: OnlineDomains
   adx_sitesettingid: 455522fd-a484-4743-b585-347850080ca1
   adx_value: sharepoint.com;microsoftonline.com
@@ -133,6 +145,10 @@
 - adx_name: Authentication/Registration/LocalLoginEnabled
   adx_sitesettingid: a3e8e356-280b-4716-a7e1-122b93d250d8
   adx_value: false
+- adx_description: Columns exposed via Web API for Site Notifications.
+  adx_name: Webapi/mpp_sitenotification/fields
+  adx_sitesettingid: b4f3cbb6-4143-43f5-8122-8c04fdd8a89a
+  adx_value: mpp_sitenotificationid,mpp_title,mpp_message,mpp_severity,mpp_displayas,mpp_starton,mpp_endon,mpp_eventon,mpp_dismissible,modifiedon,statecode
 - adx_description: 'The amount of time the Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress are to be within before the IP address has to wait Authentication/LoginThrottling/IpAddressTimeoutTimeSpan. Default: 00:05:00 (5 mins)'
   adx_name: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
   adx_sitesettingid: b58cba5d-fc52-4f80-9770-20af71cdf229

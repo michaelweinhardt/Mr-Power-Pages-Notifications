@@ -1,0 +1,201 @@
+{% raw %}
+<script>
+/*
+ * Site Notifications (PoC)
+ * Polls the Power Pages Web API for active mpp_sitenotification rows and renders them
+ * as banners (below the navbar) or toasts (bottom-right). Signed-in users only.
+ * Config comes from data-* attributes on #site-notifications (rendered by the Header template).
+ */
+(function () {
+  'use strict';
+
+  var root = document.getElementById('site-notifications');
+  if (!root || !window.fetch) return;
+
+  var POLL_MS = Math.max(10, parseInt(root.getAttribute('data-poll-seconds'), 10) || 60) * 1000;
+  var ENTITY_SET = 'mpp_sitenotifications';
+  var FIELDS = ['mpp_sitenotificationid', 'mpp_title', 'mpp_message', 'mpp_severity', 'mpp_displayas',
+                'mpp_starton', 'mpp_endon', 'mpp_eventon', 'mpp_dismissible', 'modifiedon'];
+  var SEVERITY = { 865570000: 'info', 865570001: 'warning', 865570002: 'danger' };
+  var ICON = { info: 'fa-circle-info', warning: 'fa-triangle-exclamation', danger: 'fa-circle-exclamation' };
+  var TOAST = 865570001;
+  var DISMISS_KEY = 'mpp-site-notifications-dismissed';
+
+  var bannerHost = root.querySelector('.site-notifications-banners');
+  var toastHost = root.querySelector('.site-notifications-toasts');
+  var rendered = {};   // id -> { el, version }
+  var timer = null;
+
+  // ---- dismissal memory (per browser) ------------------------------------
+  function readDismissed() {
+    try { return JSON.parse(localStorage.getItem(DISMISS_KEY)) || {}; } catch (e) { return {}; }
+  }
+  function writeDismissed(map) {
+    try { localStorage.setItem(DISMISS_KEY, JSON.stringify(map)); } catch (e) { /* storage unavailable */ }
+  }
+
+  // ---- data --------------------------------------------------------------
+  function buildUrl() {
+    var now = new Date().toISOString();
+    var filter = 'statecode eq 0' +
+      ' and (mpp_starton eq null or mpp_starton le ' + now + ')' +
+      ' and (mpp_endon eq null or mpp_endon gt ' + now + ')';
+    return '/_api/' + ENTITY_SET +
+      '?$select=' + FIELDS.join(',') +
+      '&$filter=' + encodeURIComponent(filter) +
+      '&$orderby=' + encodeURIComponent('mpp_severity desc,mpp_starton desc');
+  }
+
+  function poll() {
+    clearTimeout(timer);
+    fetch(buildUrl(), { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (data) { render(data.value || []); })
+      .catch(function (err) { if (window.console) console.warn('[site-notifications] poll failed:', err); })
+      .then(schedule);
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (!document.hidden) timer = setTimeout(poll, POLL_MS);
+  }
+
+  // ---- rendering ---------------------------------------------------------
+  function render(items) {
+    var dismissed = readDismissed();
+    var seen = {};
+
+    items.forEach(function (n) {
+      var id = n.mpp_sitenotificationid;
+      var version = n.modifiedon || '';
+      if (dismissed[id] === version) return;
+      seen[id] = true;
+      if (rendered[id] && rendered[id].version === version) return;  // unchanged
+      if (rendered[id]) remove(id);                                    // edited: re-render
+      var el = n.mpp_displayas === TOAST ? makeToast(n) : makeBanner(n);
+      rendered[id] = { el: el, version: version, toast: n.mpp_displayas === TOAST };
+      (rendered[id].toast ? toastHost : bannerHost).appendChild(el);
+      if (rendered[id].toast && window.bootstrap && bootstrap.Toast) {
+        bootstrap.Toast.getOrCreateInstance(el, { autohide: false }).show();
+      }
+    });
+
+    // remove anything expired / deactivated / no longer returned
+    Object.keys(rendered).forEach(function (id) { if (!seen[id]) remove(id); });
+
+    // prune dismissal memory for notifications that no longer exist
+    var pruned = {};
+    Object.keys(dismissed).forEach(function (id) {
+      if (items.some(function (n) { return n.mpp_sitenotificationid === id; })) pruned[id] = dismissed[id];
+    });
+    writeDismissed(pruned);
+    tickCountdowns();
+  }
+
+  function remove(id) {
+    var r = rendered[id];
+    if (r && r.el.parentNode) r.el.parentNode.removeChild(r.el);
+    delete rendered[id];
+  }
+
+  function dismiss(n) {
+    var map = readDismissed();
+    map[n.mpp_sitenotificationid] = n.modifiedon || '';
+    writeDismissed(map);
+    remove(n.mpp_sitenotificationid);
+  }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;   // always text, never HTML
+    return e;
+  }
+
+  function countdownEl(n) {
+    if (!n.mpp_eventon) return null;
+    var c = el('span', 'site-notification-countdown badge');
+    c.setAttribute('data-event', n.mpp_eventon);
+    c.setAttribute('title', new Date(n.mpp_eventon).toLocaleString());
+    return c;
+  }
+
+  function closeButton(n, extraCls) {
+    if (n.mpp_dismissible === false) return null;
+    // Own icon button instead of Bootstrap's .btn-close (its background-image icon doesn't render on this theme)
+    var b = el('button', 'site-notification-close' + (extraCls ? ' ' + extraCls : ''));
+    var NS = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 16 16');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    var path = document.createElementNS(NS, 'path');
+    path.setAttribute('d', 'M4 4l8 8M12 4l-8 8');
+    svg.appendChild(path);
+    b.appendChild(svg);
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Dismiss notification');
+    b.addEventListener('click', function () { dismiss(n); });
+    return b;
+  }
+
+  function makeBanner(n) {
+    var sev = SEVERITY[n.mpp_severity] || 'info';
+    var box = el('div', 'alert alert-' + sev + ' site-notification mb-0 rounded-0');
+    box.setAttribute('role', sev === 'info' ? 'status' : 'alert');
+    var inner = el('div', 'container d-flex align-items-start gap-3');
+    inner.appendChild(el('span', 'fa-solid ' + ICON[sev] + ' mt-1'));
+    var body = el('div', 'flex-grow-1');
+    var head = el('div', 'site-notification-title');
+    head.appendChild(el('strong', null, n.mpp_title));
+    var cd = countdownEl(n); if (cd) head.appendChild(cd);
+    body.appendChild(head);
+    body.appendChild(el('div', 'site-notification-message', n.mpp_message));
+    inner.appendChild(body);
+    var close = closeButton(n); if (close) inner.appendChild(close);
+    box.appendChild(inner);
+    return box;
+  }
+
+  function makeToast(n) {
+    var sev = SEVERITY[n.mpp_severity] || 'info';
+    var t = el('div', 'toast show site-notification site-notification-toast border-' + sev);
+    t.setAttribute('role', sev === 'info' ? 'status' : 'alert');
+    t.setAttribute('aria-live', sev === 'info' ? 'polite' : 'assertive');
+    var head = el('div', 'toast-header');
+    head.appendChild(el('span', 'fa-solid ' + ICON[sev] + ' me-2 text-' + sev));
+    head.appendChild(el('strong', 'me-auto', n.mpp_title));
+    var cd = countdownEl(n); if (cd) head.appendChild(cd);
+    var close = closeButton(n); if (close) head.appendChild(close);
+    t.appendChild(head);
+    t.appendChild(el('div', 'toast-body site-notification-message', n.mpp_message));
+    return t;
+  }
+
+  // ---- countdown ---------------------------------------------------------
+  function fmt(ms) {
+    if (ms <= 0) return 'now';
+    var s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+    s = s % 60;
+    if (h > 0) return 'in ' + h + 'h ' + (m < 10 ? '0' : '') + m + 'm';
+    return 'in ' + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  function tickCountdowns() {
+    var now = Date.now();
+    var nodes = root.querySelectorAll('.site-notification-countdown');
+    for (var i = 0; i < nodes.length; i++) {
+      var left = new Date(nodes[i].getAttribute('data-event')).getTime() - now;
+      nodes[i].textContent = fmt(left);
+      nodes[i].classList.toggle('is-imminent', left < 5 * 60 * 1000);
+    }
+  }
+  setInterval(tickCountdowns, 1000);
+
+  // ---- lifecycle ---------------------------------------------------------
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) clearTimeout(timer); else poll();   // pause in background, refresh on return
+  });
+  poll();
+})();
+</script>
+{% endraw %}
