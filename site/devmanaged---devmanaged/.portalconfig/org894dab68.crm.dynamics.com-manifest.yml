@@ -1,0 +1,524 @@
+adx_botconsumer:
+- RecordId: c651987c-e0f2-f111-a5eb-6045bd04a7d2
+  DisplayName: Bot Consumer
+  CheckSum: 6e655514257bddc08c8c206d2b470295c599be8786b23a3f59133068282201b3
+  IsDeleted: false
+adx_contentsnippet:
+- RecordId: 17788842-7e4f-1e3a-7a73-a862157815d3
+  DisplayName: Logo alt text
+  CheckSum: 55142212a5a2e9eb6e62e21510e84fbdf6b6148352ea4a417261d5a26623c918
+  IsDeleted: false
+- RecordId: 305ffe32-1b0b-b1be-576d-2b1d0de73ff9
+  DisplayName: Site name
+  CheckSum: 3c946031efcdaa092a920a043ddd6e2393c06d270bc6024dca65913011e22480
+  IsDeleted: false
+- RecordId: 3aa0a056-79ec-4f7f-878c-34047af76feb
+  DisplayName: Search/NoResults
+  CheckSum: 062b7764982d3620a43e37364f2993bdc9d136adda1fded1bbcdc8229cf63c58
+  IsDeleted: false
+- RecordId: 3b1e9bbb-2f6b-4bf7-ac6e-4e75fb166ae1
+  DisplayName: Footer
+  CheckSum: e452080f48faa056d34b3e3c246210477f61f2f64d2c8d4725b093aba8041a9c
+  IsDeleted: false
+- RecordId: 4ce0b10c-dbd5-410d-83f4-12789f802d7e
+  DisplayName: Mobile Header
+  CheckSum: cd8f82ced1fc1e1fc6afdde8d49d0cebb148a52abb3150efc39e09d8068b18e6
+  IsDeleted: false
+- RecordId: 4f6ec3f9-7d7e-4d7d-94a4-79cbb6544b0b
+  DisplayName: Header/Search/ToolTip
+  CheckSum: b9a2e8c44077cd0ee85d0c9ef685581dfd87cf103b3e0a1052ce343f24b6706a
+  IsDeleted: false
+- RecordId: 60f43252-15ff-4007-8be7-7d95ea824379
+  DisplayName: Header/Toggle Navigation
+  CheckSum: 074d141782a932d20b8a0d5491aa9023a6dac2808e47e9b9c21d1ffb9cd0fde1
+  IsDeleted: false
+- RecordId: 6e3925f0-355f-1bd5-58e7-3494bfb26490
+  DisplayName: Logo URL
+  CheckSum: 69497ab8d8e6906ac72b574adfcbabaacc998d442678bd4fdd08834f6915c02b
+  IsDeleted: false
+- RecordId: 7e5c5c5f-78ec-4fdc-8aca-d98b643e2aed
+  DisplayName: Search/ResultsCount
+  CheckSum: b48d227521da67da19d89b9f4936cb942ebde153cacaaf5426ac55892503641a
+  IsDeleted: false
+- RecordId: b79faccd-35cf-41d5-95fa-4416d10b1f0d
+  DisplayName: Search/Title
+  CheckSum: ebae78b16e0ba457c39b72cf7c25eb7e7a8cf9bae3532617edacfb1de32c5a7e
+  IsDeleted: false
+- RecordId: b93e8aae-6a75-4725-bbdd-c954fbf87d28
+  DisplayName: Search/ResultsTitle
+  CheckSum: d64ecf5556808ffc0f44229e3a8e58d5f580e47056fe64cd2f587e9756743525
+  IsDeleted: false
+adx_pagetemplate:
+- RecordId: 1692939d-62a9-4206-8548-583b01ae3dc7
+  DisplayName: Default studio template
+  CheckSum: f6a47f9065d22e90041e822d026670b45f65e614102958f3c3430b8b199fba16
+  IsDeleted: false
+- RecordId: 2fb63c35-36db-4067-9874-051b78df6ed7
+  DisplayName: Profile
+  CheckSum: 798551e76567b9677dee36ed584e6b6502491bbcdb23817692c65696ea7216f3
+  IsDeleted: false
+- RecordId: 307a8036-6309-41d7-a746-a3537c1203e2
+  DisplayName: AI Search PageTemplate
+  CheckSum: e46a9e2431222ca5837c2bd7593089c3da51cca9f684fc5765e54deef948c1a9
+  IsDeleted: false
+- RecordId: a43ee16e-eac4-46ab-93fd-e29396b38c67
+  DisplayName: Access Denied
+  CheckSum: b7c66e14ef114f0b563fcf8f69088627a4a9e1b1092c52de099d47ef4ef34808
+  IsDeleted: false
+- RecordId: b4f60574-8601-4a1e-a45d-782fc1286afb
+  DisplayName: Search
+  CheckSum: 25d0604a084cd537737f98a4e1e76cb3e1fbfabfa674691cb77519ce5c16f6a2
+  IsDeleted: false
+adx_portallanguage:
+- RecordId: 40d6b618-3c76-41b0-a4a9-74bcb8537d03
+  DisplayName: English
+  CheckSum: d818ae82f44676a6d0b6a3e61b8e331fdb16a1e1a7034100140f77fefaeb7ca0
+  IsDeleted: false
+adx_publishingstate:
+- RecordId: 85abae1f-5b2a-47ed-9246-ee2b55c82e32
+  DisplayName: Published
+  CheckSum: 6d6280aa0d9d0e51e956500fa6ed9c7dabe58e61645e09cb83e5625316529e39
+  IsDeleted: false
+- RecordId: e542c0e7-5567-4eba-ad7e-a57145fcfb76
+  DisplayName: Draft
+  CheckSum: 158923c4b3190a2646b17abea85bd28b991d382a5c083a630319db97456bbbb8
+  IsDeleted: false
+adx_sitemarker:
+- RecordId: 570c37f0-ed0b-4b27-819f-984af0f2fb8c
+  DisplayName: Home
+  CheckSum: ec5305a54b7b0ed8e1513e64b4d8185aaa77a70dc6edc16dc6a2a89cf37182cd
+  IsDeleted: false
+- RecordId: 63a08156-56d3-44c0-b08f-9e37367ac6cb
+  DisplayName: Profile
+  CheckSum: 55c22127201f4693afc9698513655fa3c6b5230b5678981e67d5ec5cdc8da846
+  IsDeleted: false
+- RecordId: afefb1b1-5147-4079-9d80-2594bd3b048c
+  DisplayName: Access Denied
+  CheckSum: 37d31540f5841ecf4f58ee1d002df5a7b4072ab19ea62086cfa0c1bed51d4b1e
+  IsDeleted: false
+- RecordId: d899865f-4ac1-4aad-9033-9503fd3e7d7f
+  DisplayName: Search
+  CheckSum: 81364b07859bd2daa59037df686ee172f38dbf49f8fbd24188be4debc6392042
+  IsDeleted: false
+- RecordId: ea4d5e92-7eaa-49da-8bb0-67a683f4dcb4
+  DisplayName: Page Not Found
+  CheckSum: 863db18b8a89a9e8c45c9a463e0570f3974ddba57616c2589c2988116c654087
+  IsDeleted: false
+adx_sitesetting:
+- RecordId: 0006a262-b772-44a8-abc4-b89d8edb7a3f
+  DisplayName: Authentication/Registration/Enabled
+  CheckSum: 4a908f5d5997fa50719147840cf1feb9c8b437b79dfd77d140357b7c8cff869f
+  IsDeleted: false
+- RecordId: 00adb0ea-d860-4f98-97b6-31e0bdfdb519
+  DisplayName: Authentication/Registration/DenyMinorsWithoutParentalConsent
+  CheckSum: 9a6e1fc3d364714c688543df138593264fb56e8dce74cb3dcbbaff07e96a7fc1
+  IsDeleted: false
+- RecordId: 064c6a22-1989-4803-82c7-242595c796bd
+  DisplayName: Authentication/Registration/TermsAgreementEnabled
+  CheckSum: 5638b4c0e53aff3394824bbe299533834fd54026ec20d981c650f6beacc412f2
+  IsDeleted: false
+- RecordId: 0aaab567-884c-4fbd-be00-e0e095b4b334
+  DisplayName: Authentication/Registration/ExternalLoginEnabled
+  CheckSum: b618da452a4b91f8d1b02af68fd20337c2a72504c2c04721e78e9d2f7389bf55
+  IsDeleted: false
+- RecordId: 0f59478f-5573-4fb7-a055-81eaf1212ee0
+  DisplayName: Authentication/Registration/TermsPublicationDate
+  CheckSum: 3ba0b635c4091926695fa0f7f75424f688c2d5feb0f810f2dd2dba85d8cdeab2
+  IsDeleted: false
+- RecordId: 1717338a-3c50-43a8-84d6-e788b734e3dc
+  DisplayName: Search/RecordTypeFacetsEntities
+  CheckSum: 9a71f1f9352b9e02b154a5eedd78ff4a7ac3ce45e880014c7a0e601355f4aef1
+  IsDeleted: false
+- RecordId: 1d13081f-3275-4c6c-91af-16af1696b577
+  DisplayName: CustomerSupport/DisplayAllUserActivitiesOnTimeline
+  CheckSum: 262b7293b38492b52eb79d71049ba5d2ad87a9ee82b6bb78767490d042b57390
+  IsDeleted: false
+- RecordId: 24e11da2-1ae9-497f-90c2-62c817b06ca2
+  DisplayName: Authentication/Registration/DenyMinors
+  CheckSum: f68f74bad234a7c71912c686b322789237190f296088266aab4be95887f8d308
+  IsDeleted: false
+- RecordId: 2a5d3393-f86f-4109-a21a-db5fd2b61732
+  DisplayName: Authentication/Registration/ProfileRedirectEnabled
+  CheckSum: d0bc7a2e667d8894ed8ed90970d32617f92f0e71678b442182d741c68c164423
+  IsDeleted: false
+- RecordId: 2b363098-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: Authentication/OpenIdConnect/AzureAD/Caption
+  CheckSum: d8e12d071a439ca9732a23713f0119bf3e0db6d27cd0ad98e4963bcc97b37df2
+  IsDeleted: false
+- RecordId: 300f5cad-43b0-4355-97ce-1e04a169571c
+  DisplayName: KnowledgeManagement/DisplayNotes
+  CheckSum: 798056c40207ab5fd295ae3493b223853bb5dc5067d03d4a7364b16303074368
+  IsDeleted: false
+- RecordId: 30363098-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: Authentication/OpenIdConnect/AzureAD/RebrandDisclaimerEnabled
+  CheckSum: 848cf38ed648fbc2e6ab44f4d7abc14c3f727d63753ff60cc0ad6b5fede998fa
+  IsDeleted: false
+- RecordId: 30c8c77e-10bf-4625-ba1b-fb5a4733b754
+  DisplayName: ThemeFeature
+  CheckSum: 42111e9911e17a34216b433e657fe170d7807fdc776c86aba1c736edd20695cf
+  IsDeleted: false
+- RecordId: 380016af-c06e-4682-b94a-4dab6f3fbc21
+  DisplayName: Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress
+  CheckSum: 21ef3d80f0d88afb960e8ca32c360eeab0901025ab62915d2efdadd8406ad3a5
+  IsDeleted: false
+- RecordId: 455522fd-a484-4743-b585-347850080ca1
+  DisplayName: OnlineDomains
+  CheckSum: 9bdfd7ca6e1307cd39e1a2a7c58774e4c9b8cc33732f0522b87ea8c7f2fb397a
+  IsDeleted: false
+- RecordId: 45c97f89-6067-458d-a312-9845a10de712
+  DisplayName: HTTP/SameSite/Default
+  CheckSum: 80d202367cd21f2b4550b6d0173e77b5570466ecd1573b7747884f0d1d7698f5
+  IsDeleted: false
+- RecordId: 4643443c-22ad-4818-927c-fe5609dde918
+  DisplayName: Authentication/LoginTrackingEnabled
+  CheckSum: 0ecad75100452f342636aabd0e04f569dfbbd2bb68cd2d2f3d99a5dd61fea68a
+  IsDeleted: false
+- RecordId: 49a3d123-47f9-48b3-8470-e59c12999585
+  DisplayName: Authentication/OpenAuth/Microsoft/ClientId
+  CheckSum: 70b6e6c0c0ffdf7e3023066a311eec452b49c14736da5a3f46b0101380a7d29e
+  IsDeleted: false
+- RecordId: 4a053f54-c8d2-4580-8c0e-4db92479ec36
+  DisplayName: Authentication/Registration/AzureADLoginEnabled
+  CheckSum: d528228f8faaa4a7ae3756039e1fc3a8312387b02f245c3115a159ac79fce9b7
+  IsDeleted: false
+- RecordId: 4cc96197-eff7-454e-aa98-d1767c80fbe5
+  DisplayName: Search/FacetedView
+  CheckSum: 5aa8fce3ed9d743186afbfc21d3c370b05397e4e5a5a149a6f81ca552608448a
+  IsDeleted: false
+- RecordId: 61d248f3-f7d3-43fb-9bea-b8ff316199b6
+  DisplayName: Authentication/OpenAuth/LinkedIn/ConsumerKey
+  CheckSum: 64efa72b6102d63f492abf689117e8e4de08f546a36beaa017e821295c4fe9de
+  IsDeleted: false
+- RecordId: 64d5098d-a37f-4bbb-a351-c7bbdca48b4e
+  DisplayName: Profile/ForceSignUp
+  CheckSum: e1ff10915aa4b7479fb456b762eb453a427e2255e336a94e54e2ce52b3c0726f
+  IsDeleted: false
+- RecordId: 6a5f91a8-86b0-41b7-81f4-58bbd964cff0
+  DisplayName: Authentication/Registration/LoginButtonAuthenticationType
+  CheckSum: d39c8a44b39984b64677fda841fde414e440d811adc5a436fd0a31bdcd03640b
+  IsDeleted: false
+- RecordId: 6f9d9fc0-d0f4-4b1a-af03-4bc4ffd16da7
+  DisplayName: MultiLanguage/DisplayLanguageCodeInURL
+  CheckSum: 8617345fec420a7df6a5f1949258702c1bbe206c9433886d6281c58954c9bca4
+  IsDeleted: false
+- RecordId: 7109859b-0174-482e-ab2a-b41ddae75b1c
+  DisplayName: Search/IndexQueryName
+  CheckSum: 97aed60c44eddaf2341eb22eb3615781d728f0dcb0f9ad0e7096bfa45be0fc0e
+  IsDeleted: false
+- RecordId: 78efa8c1-f7e8-4059-a4d2-7fa96a4ce672
+  DisplayName: Authentication/OpenAuth/Microsoft/ClientSecret
+  CheckSum: 2caf91f96e6fb83beba70b4b5190caf1b62613669cde8526b4c30720f17f2e20
+  IsDeleted: false
+- RecordId: 7ae6cc2a-a78e-45f1-9166-3e9dbeb7dc3b
+  DisplayName: Authentication/LoginThrottling/IpAddressTimeoutTimeSpan
+  CheckSum: 4a8a4f73371ffcca8546526b7143ec25c483929891464b27f1b40c65cd9da2e3
+  IsDeleted: false
+- RecordId: 7cec73bd-70d9-4ec1-96f4-cd5cbd41fc8d
+  DisplayName: HTTP/X-Frame-Options
+  CheckSum: 302f789cf88e0d9013c396638d6bf32025c6e1297053eadf048c6313790460f6
+  IsDeleted: false
+- RecordId: 807f2cff-7029-42ee-8fa3-928648269404
+  DisplayName: search/filters
+  CheckSum: 8d6b8774ebd977954965efbee537ad8600e69eb26c58ab30701192e1de434646
+  IsDeleted: false
+- RecordId: 814b7cfb-a216-4333-8171-0fadf5010750
+  DisplayName: search/query
+  CheckSum: e502c97d2fa10f2cbbd5cf5663921555f79826030debc3e77cb197bb0e3bda73
+  IsDeleted: false
+- RecordId: 841374bc-2741-4ec0-a73d-db61bd596194
+  DisplayName: Authentication/OpenAuth/Facebook/AppSecret
+  CheckSum: 14be4d29114fc84ec67636ac1fb3a4688a10e3276ed97babe94c49dbc45af88b
+  IsDeleted: false
+- RecordId: 86f2fe2d-2d64-43ab-9d3e-6ab3a9b8a64e
+  DisplayName: Header/OutputCache/Enabled
+  CheckSum: 992fe3a968224a0dbb745b73afdf16c1b5b6dffe575faf51fcf13b91ad3cf538
+  IsDeleted: false
+- RecordId: 8c1d9da4-5a1b-4bf8-8e43-7ea3ac7cbba0
+  DisplayName: Authentication/Registration/InvitationEnabled
+  CheckSum: 46453ec37911db255674d52d1b8fc65bfd0fc4cf32b79f216b9030d7fb919624
+  IsDeleted: false
+- RecordId: 8eb51e26-617b-4eb0-98e0-5687048a8547
+  DisplayName: Site/BootstrapV5Enabled
+  CheckSum: c6f1e70b0390a0c92b59ccea7debd17bf76cd5e0694a524709a8349954c8e985
+  IsDeleted: false
+- RecordId: 9186da58-8512-4a6d-a3b5-54db5eacd3c2
+  DisplayName: Profile/ShowMarketingOptionsPanel
+  CheckSum: d721d4ee0040ff08a10b0d08773daa7110bff9bd047b9ef5e03ad51ffa9bdfc5
+  IsDeleted: false
+- RecordId: 987be312-d251-40df-bd90-c02effe79ace
+  DisplayName: Authentication/Registration/OpenRegistrationEnabled
+  CheckSum: 76ee283b28343199743c134a23f9c4610a1f4fdde4240e323895afb6dcabff1f
+  IsDeleted: false
+- RecordId: 99386d34-f38c-4825-92d7-5caece1779bf
+  DisplayName: Search/IndexNotesAttachments
+  CheckSum: f14597fe3dd7dce5d89c279116f89f60f4df607a4858b41a5be28aa661b24532
+  IsDeleted: false
+- RecordId: 9d6aff8c-cd8e-468d-8dba-4233bd4ef21e
+  DisplayName: Authentication/Registration/EmailConfirmationEnabled
+  CheckSum: 4e39500b5942a33dfb8b93c0dd51fc8b9762b47accfc013a8bf6548acff12529
+  IsDeleted: false
+- RecordId: a12722af-81dd-46e0-973a-bc7f046cc89b
+  DisplayName: Header/ShowAllProfileNavigationLinks
+  CheckSum: cf7c1c165d021e6ed72eaab731c70b1e55aa940e910806011d3f40a9a044866a
+  IsDeleted: false
+- RecordId: a3e8e356-280b-4716-a7e1-122b93d250d8
+  DisplayName: Authentication/Registration/LocalLoginEnabled
+  CheckSum: b783d782e0d8f7ec603c4181f55f945fc5f253f99c0ae7148c8b3ac5c207772a
+  IsDeleted: false
+- RecordId: b58cba5d-fc52-4f80-9770-20af71cdf229
+  DisplayName: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
+  CheckSum: 49cf2c178db81ebdece85fe5bef89d8064272906968da1f8d73615ac520a34e5
+  IsDeleted: false
+- RecordId: c9a66cfd-c1f1-4aaf-bc6b-9d1df7ed4bea
+  DisplayName: KnowledgeManagement/NotesFilter
+  CheckSum: 8e6a84d73473b57fa66f62b4e5d74876b9cc9d6b1ec4c1ccd31bbceb7ceb9f06
+  IsDeleted: false
+- RecordId: d0e95283-27e4-43b6-9a87-ae4aab882c53
+  DisplayName: MultiLanguage/MaximumDepthToClone
+  CheckSum: a5be7bb53083d42971211e7638760de42737f1b80902f1249f0b01ebba1dcbd9
+  IsDeleted: false
+- RecordId: d1d13fbe-1661-4882-9d14-3b1a5c067359
+  DisplayName: Footer/OutputCache/Enabled
+  CheckSum: 98792f00e72d50814150338e6ee543d89070316a5f1b8acd75712530189b978c
+  IsDeleted: false
+- RecordId: d1d5371c-faf3-4d6f-9aba-e33cf141ff97
+  DisplayName: Authentication/Registration/LocalLoginDeprecated
+  CheckSum: ec5908a2ffbdff73156c7ae871e084b62704ab8cc251edd0d0cb2334ce99deb1
+  IsDeleted: false
+- RecordId: d4781a2d-0e12-42ab-9a58-73f40b5b3b8b
+  DisplayName: Authentication/OpenAuth/Facebook/AppId
+  CheckSum: 15e3e5d0baf411506441e4629eaf359dc929f55b82f5bb8c4f0ae30889ef72f9
+  IsDeleted: false
+- RecordId: ea0786c9-2b58-48c0-826c-d5c7f4939a37
+  DisplayName: Authentication/OpenAuth/Twitter/ConsumerKey
+  CheckSum: 765213705246d956e1a2a1bcd30bf46779c8277925e11b9d3ed782d29f7b61b8
+  IsDeleted: false
+- RecordId: ed7f3607-d567-4419-9558-11b18656ab46
+  DisplayName: Search/Enabled
+  CheckSum: c151a2e5689745be45379f6a9bd714369c347a47379b49d28b3485ad2f2f9b53
+  IsDeleted: false
+- RecordId: f0729a8f-3da9-43e4-86db-9409c7cbb8e8
+  DisplayName: Authentication/OpenAuth/LinkedIn/ConsumerSecret
+  CheckSum: 33e851ff3790f07f68c68d54170a6bebf0d6dd542114e5da2f57d177cb710c16
+  IsDeleted: false
+- RecordId: f5d7ae65-659e-4ee5-845f-b8c87fe178e5
+  DisplayName: Profile/Enabled
+  CheckSum: 607ea4c2064e5123637827e8790b7b8fd797c39354dad74842711ed302b998b9
+  IsDeleted: false
+- RecordId: f8f4064a-8920-455d-9fe0-80875f3ea5f1
+  DisplayName: Authentication/OpenAuth/Twitter/ConsumerSecret
+  CheckSum: 598c3015c0eca5f23f06a3b52791b84b427a40b8bb25448d02cda48e83326d78
+  IsDeleted: false
+adx_webfile:
+- RecordId: 19bfcdf6-8e64-452e-ab7e-a47335b0f127
+  DisplayName: Logo-sm-64.png
+  CheckSum: 35cc44b497334557d7f1f6d35c23c685edf3e106f33e1f163d74a92351c5d519
+  IsDeleted: false
+- RecordId: 4611e972-fde0-4dff-b25a-ccf6214da9fd
+  DisplayName: robots.txt
+  CheckSum: 013613204836c2287afc7fb5839d825a168ca27f7a7b6d8efe4e3ca3c74fd6dc
+  IsDeleted: false
+- RecordId: 6cc279c6-24ef-41f1-ae39-ddcb1758e179
+  DisplayName: bootstrap.min.css
+  CheckSum: 84f9dd375165505acb993fea8488474e204f2837baac073dae3348386c5e039d
+  IsDeleted: false
+- RecordId: 847106d9-ab3e-41e4-a8da-2175f24362b4
+  DisplayName: portalbasictheme.css
+  CheckSum: de78f1b602e65482caa6d6fb5871fd1f7f74bc9964571d5899e8f2ea8c7c27ad
+  IsDeleted: false
+- RecordId: b9106cfb-1198-4724-bb8b-afa822af5824
+  DisplayName: Cat-PC.png
+  CheckSum: f55389c83f170e0f534576bed89b2ae91c509b9652246ea9247c4f077baabc65
+  IsDeleted: false
+- RecordId: dc6009c8-4d0d-430b-b271-ea56d6be7067
+  DisplayName: theme.css
+  CheckSum: c47ce219c873ee60027b10ce6e0fe7457db8f957e2c7501842ce024b0c0c4217
+  IsDeleted: false
+adx_weblink:
+- RecordId: 35faae28-58a7-45ff-bd38-fca926bbf76f
+  DisplayName: Home
+  CheckSum: 54a220b24922e3026e2f968f147ec9120ad9aab552e65043c182f77b25111ce2
+  IsDeleted: false
+- RecordId: bff08428-cec9-4ee1-b2d6-5d9cdadc8c4b
+  DisplayName: Profile
+  CheckSum: 6a95651bdcf0d8b0c5390116486a6ef42771041ba6f1692fb4760da6d1d087f7
+  IsDeleted: false
+adx_weblinkset:
+- RecordId: a76cf691-640d-4bbb-9174-e4f9a98c9660
+  DisplayName: Default
+  CheckSum: 32cea83245ae702193eab0a1cd729cd181122ea186fde92bf16b2dbb15b90493
+  IsDeleted: false
+- RecordId: bb2c78eb-f353-479d-b58a-59f0d6b4b23a
+  DisplayName: Profile Navigation
+  CheckSum: df0affd9049ff99d22b6a824eb6d716d160874cf6feeccd80a52b5355fcbb60e
+  IsDeleted: false
+adx_webpage:
+- RecordId: 007bf3cd-542e-444e-8e4f-3be339c01e09
+  DisplayName: Profile
+  CheckSum: 712a114f7621b056038085fa3b09ab56c7f0919a6682a6c02a82af631ab46e42
+  IsDeleted: false
+- RecordId: 0aba0ff7-6cda-49db-a5bb-6d173ff8b60d
+  DisplayName: Home
+  CheckSum: 9ee818919bc24855ffd5e821b38d3f4ecc05765261b37666379ab7d4af3fb42a
+  IsDeleted: false
+- RecordId: 20bcb191-c03f-430d-8634-fc302f9075cb
+  DisplayName: Profile
+  CheckSum: 40ea95b9ba217f92a14e8fa6e5389758162fa38ab263d0934ac790679892aeed
+  IsDeleted: false
+- RecordId: 77c83333-3fb7-42d1-acb5-0e9722dff450
+  DisplayName: Page Not Found
+  CheckSum: 6013e7c0316d998da117f9405b5be2ee943a777277886e5e16b9b5fa8d5ad126
+  IsDeleted: false
+- RecordId: 82f14f59-534f-4287-95c0-2b9d564a7ef8
+  DisplayName: Access Denied
+  CheckSum: 8b509e2fd918c6db51ef8c9d3c7f95d88a33d4d73860f925a9239f792149a28b
+  IsDeleted: false
+- RecordId: 8f14de48-a13f-4e49-85d2-0d62aaac9c2b
+  DisplayName: Search
+  CheckSum: 1b2ef522f4889c4a66077d7a3fcde38e1bfe9c660bd35e497ac9c2c7b4e58692
+  IsDeleted: false
+- RecordId: a8802804-9600-41e5-a4fd-36bbe17dac42
+  DisplayName: Search
+  CheckSum: 31579944040a1b07e897ae41885f26ffe58beb03e35d391e63ef99a8c04ddbda
+  IsDeleted: false
+- RecordId: ad448b2d-3252-428f-a649-8d8dbf9ef20c
+  DisplayName: Page Not Found
+  CheckSum: c874c52f600b7be4f2fe684d74495aff6165dc110d21ddd4152f4c5d070e3011
+  IsDeleted: false
+- RecordId: cfba1781-3663-40f9-b357-150782166ad4
+  DisplayName: Access Denied
+  CheckSum: 435069392c74c9875574b3720a9eed22769a295a17489955cab5f9cf23307de2
+  IsDeleted: false
+- RecordId: cfd58679-69f1-4f7e-8096-35de780fab57
+  DisplayName: Home
+  CheckSum: 45ec216f79b77c5e76b14d4ddb1285eea35d942080b6e0ac1bb5a65af4cf5d8d
+  IsDeleted: false
+adx_webpageaccesscontrolrule:
+- RecordId: 708a845b-bf97-4048-a931-8999988cb866
+  DisplayName: Grant Change to Content
+  CheckSum: 6edf1bf506a6d8b15425e3df3ba7fee1e279edf9b55636b83f2bb03e7de87d5e
+  IsDeleted: false
+- RecordId: 88853dd2-2eae-40ac-adbe-420c19d3cccc
+  DisplayName: Grant Change to Administrators
+  CheckSum: 55f53ed6ae2c65f1506d47b7823e658646065411632fe0fe4e5e37341338b44f
+  IsDeleted: false
+adx_webpageaccesscontrolrule_webrole:
+- RecordId: 53ec869c-1c59-491e-8f2c-8177f2c0ee2d
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:88853dd2-2eae-40ac-adbe-420c19d3cccc:adx_webrole
+  CheckSum: 3f6d9c5a27333ea4b4bebac7afee262918d241045677c33ec21109888a572769
+  IsDeleted: false
+adx_webrole:
+- RecordId: 111de1f1-74fd-47fe-a17f-0db93afa485d
+  DisplayName: Anonymous Users
+  CheckSum: 414940b12ea177871c1a8f8540edfd42a4bf5842610627521b9cd5573c791180
+  IsDeleted: false
+- RecordId: 53ec869c-1c59-491e-8f2c-8177f2c0ee2d
+  DisplayName: Administrators
+  CheckSum: e221b8b95bdd7e5b2204a1bf5222a98835ed0a88fcb1648010c409c9491ef678
+  IsDeleted: false
+- RecordId: ead77d59-6293-4564-9a80-87f30796fea8
+  DisplayName: Authenticated Users
+  CheckSum: e04e127f9f9d3b2063bee2f08853fbeff12d6102b19109dcbafbc7f2abe87052
+  IsDeleted: false
+adx_website:
+- RecordId: cc65e796-400f-418b-8301-1a69df18d25e
+  DisplayName: DEVManaged - DevManaged
+  CheckSum: 746414ada5fe87058a47f32f9b1b451d483263220c52fac63cef25fe2adb2659
+  IsDeleted: false
+adx_websiteaccess:
+- RecordId: 228d9514-dfc1-4fc5-bb6e-200dfaec73dd
+  DisplayName: Preview permission for Blank Template
+  CheckSum: b3466900f4c435ea3d1c8dfc217a3033fbe70c47281308db26270f051ca9d902
+  IsDeleted: false
+- RecordId: 248dff72-0002-4c05-913a-cccc23e227f8
+  DisplayName: Administrative permissions for Blank Template
+  CheckSum: ede23d15e0cfe6c01e4c32428dee82e28ec09f0a230f70003c02065927c86d4b
+  IsDeleted: false
+adx_websiteaccess_webrole:
+- RecordId: 53ec869c-1c59-491e-8f2c-8177f2c0ee2d
+  DisplayName: $RELATIONSHIP$adx_websiteaccess:248dff72-0002-4c05-913a-cccc23e227f8:adx_webrole
+  CheckSum: 59f04fdd81d0cef20dfcc2a74081e55de6bca5b3d031533fa0a7722825171b9a
+  IsDeleted: false
+adx_websitelanguage:
+- RecordId: 40d6b618-3c76-41b0-a4a9-74bcb8537d03
+  DisplayName: English
+  CheckSum: b2eb34b1ac3a49b357388d4bf3c648c8b0ba2bbb8edf1ada77ade9212030d391
+  IsDeleted: false
+adx_webtemplate:
+- RecordId: 18cc13d1-3a78-4670-b9ed-29991e833ced
+  DisplayName: Header
+  CheckSum: 70cdc9b0d781fbef613e9cc50c8274043373209c61415b5c56007801414fdb7a
+  IsDeleted: false
+- RecordId: 1d3d90f0-7806-41bd-b9c9-6f4929f225a4
+  DisplayName: Languages Dropdown
+  CheckSum: 19859f5ac0f33f96a8ec6294b098a8e30f5560c2c27c5525dfd3110d4e96989e
+  IsDeleted: false
+- RecordId: 1e182530-112a-434d-be01-5fef88fb4e80
+  DisplayName: Pagination
+  CheckSum: a527181bc568d0c9b89fafd9fccdfbb51104fc5a60310b31453f06d700268e58
+  IsDeleted: false
+- RecordId: 3361c717-ec7f-416a-a12d-5c71611e858d
+  DisplayName: Pages Breadcrumb
+  CheckSum: 855b6558e5efd302c0141b110623f98648db91032b2f96dae7230e30b522aad7
+  IsDeleted: false
+- RecordId: 5f6e7a81-5fbe-47a5-a2c5-97e6b0b4ce10
+  DisplayName: Default studio template
+  CheckSum: 69059f8dca79c311e06be83ac4e18ef87f35fc51826e5c744f0c7d5e2ea4f112
+  IsDeleted: false
+- RecordId: 6f93ab6d-df77-45e6-9415-856df12cbb40
+  DisplayName: Search
+  CheckSum: f1caaf0560e05601f4e7a3c4b850af7d2cb929340e59932af638f76797240970
+  IsDeleted: false
+- RecordId: 96aff3e7-eeea-4eac-b649-bedffcad7efa
+  DisplayName: Breadcrumbs
+  CheckSum: 4145e6c3be7e7cea445dffea73aa6dd1cbf7db008623838847cc0feaa7a31c99
+  IsDeleted: false
+- RecordId: 9a83c321-5661-47e0-88f0-b30a166dd28b
+  DisplayName: Page Header
+  CheckSum: 50a119e4c23786fa8afc7601513ee8635fbf970b5610958ac2a6411f82a4f84d
+  IsDeleted: false
+- RecordId: d1cebd95-b8af-4086-a7d9-1b93ee212990
+  DisplayName: Footer
+  CheckSum: 8aee7d1ea4bbbd6907a111a554dc592618cd1da09620d2298aba43ea77d6a0ad
+  IsDeleted: false
+- RecordId: d2541c3e-b2dc-447c-a809-5a038119ad1c
+  DisplayName: Search Results
+  CheckSum: 95e58adbd0255421efb11a59bcf1d9f8b6557f229240d1c597dceb2709b4ecee
+  IsDeleted: false
+- RecordId: f5059a18-8d79-4010-a7e1-aedcd8904cfa
+  DisplayName: Power Virtual Agents
+  CheckSum: 8c7eb8c8080f27ed6830334faa2f1e63808233c84835a2260be7bccd3feabaea
+  IsDeleted: false
+- RecordId: f917aca3-ad9e-43ab-aa54-5bc333cf63c6
+  DisplayName: Page Copy
+  CheckSum: 9456679be5d3a2774aa2c8abe79e45a4d6d304e1411a84fa4b84d8a8d67d44e8
+  IsDeleted: false
+- RecordId: f9dc808a-b081-422a-bcb0-61f4d00f7705
+  DisplayName: Layout 2 Column Wide Left
+  CheckSum: 225e97bb206c26b3a00d6737d016987cd58a4a0b6847a6bbbcff5e2d39c3790b
+  IsDeleted: false
+annotation:
+- RecordId: 1fd92180-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: robots.txt
+  CheckSum: 1c4584172177407eca807dfef71149d7a63c6c0bd03c2dd6c7a3d793b4e06a37
+  IsDeleted: false
+- RecordId: 35d92180-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: Logo-sm-64.png
+  CheckSum: 025a9dd5f0db211c4aa1bd5597371870194221a02705c9e8265814831919a4b3
+  IsDeleted: false
+- RecordId: 50d92180-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: Cat-PC.png
+  CheckSum: 5386c4908c37b2ef2817a722a69dd7cc6075bd28c1ba6cfa023c3c0f507dd76f
+  IsDeleted: false
+- RecordId: 57d92180-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: theme.css
+  CheckSum: cdba31f5066cbc8f7d83a06d43c01cd2c347eb71cc41826683c5e5365f6aa172
+  IsDeleted: false
+- RecordId: 68d92180-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: portalbasictheme.css
+  CheckSum: c06daf47ba90838ddc6cc80bbc1beaf491464374459ad7e8771de8dae767a46a
+  IsDeleted: false
+- RecordId: 6cd92180-dff2-f111-a5eb-6045bd04a7d2
+  DisplayName: bootstrap.min.css
+  CheckSum: 11e259a010880943a72d7d4a8ea0dfc533da7f521bb9e23fb8004c54045f9ada
+  IsDeleted: false

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pac-cli": {
+      "type": "stdio",
+      "command": "pac",
+      "args": ["copilot", "mcp", "--run"]
+    }
+  }
+}

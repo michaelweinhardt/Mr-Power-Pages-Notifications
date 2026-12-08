@@ -1,0 +1,4 @@
+# Claude Code local settings
+.claude/settings.local.json
+# Power Pages download artifacts
+*.log
